@@ -129,7 +129,7 @@ Computer-vision pipelines for sports video at Youstar Sports — action recognit
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=varshaas07&show_icons=true&hide_border=true&bg_color=1a0b2e&title_color=d946ef&icon_color=fb923c&text_color=ffffff" alt="Varsha's GitHub stats" />
+<img src="https://github-stats-extended.vercel.app/api?username=varshaas07&show_icons=true&hide_border=true&bg_color=1a0b2e&title_color=d946ef&icon_color=fb923c&text_color=ffffff" alt="Varsha's GitHub stats" />
 
 </div>
 
